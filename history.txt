@@ -1,0 +1,6 @@
+Factorial of 5 is 120
+Even numbers till 50
+Divided 1.0 by 2.0
+Factorial of 20 is 2432902008176640000
+Even numbers till 45
+Divide 5.0 by 0.0 = Cannot divide by zero!
